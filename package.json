@@ -1,0 +1,13 @@
+{
+  "name": "oguy-apps-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brand assets (logo) untuk developer Oguy Apps, dipakai lintas aplikasi.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
