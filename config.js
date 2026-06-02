@@ -3,7 +3,7 @@
  * Nilai yang sering berubah dikumpulkan di satu tempat agar mudah dirawat.
  */
 window.OGUY_CONFIG = {
-  contactEmail: 'oguy1991@gmail.com',
+  contactEmail: 'oguyapps@gmail.com',
   cekdulu: {
     // "coming-soon" sebelum rilis Play Store, "live" setelah rilis.
     releaseStatus: 'coming-soon',
