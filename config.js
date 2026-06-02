@@ -11,12 +11,12 @@ window.OGUY_CONFIG = {
     playStoreUrl: 'https://play.google.com/store/apps/details?id=com.cekdulu.app',
     plusPrice: 'Rp29.000',
   },
-  beresq: {
-    // BeresQ adalah web app (PWA/SaaS), BUKAN aplikasi Play Store.
+  antrify: {
+    // Antrify adalah web app (PWA/SaaS), BUKAN aplikasi Play Store.
     // "coming-soon" sebelum live, "live" setelah app bisa diakses.
     releaseStatus: 'coming-soon',
     // Isi/edit saat web app sudah bisa diakses (dev/demo pakai subdomain Vercel).
-    appUrl: 'https://beresq.vercel.app',
+    appUrl: 'https://antrify.vercel.app',
     // Harga langganan mulai dari (tampil di landing).
     priceMonthly: 'Rp99.000',
   },
@@ -48,9 +48,9 @@ document.addEventListener('DOMContentLoaded', function () {
     el.textContent = cfg.plusPrice;
   });
 
-  // --- BeresQ (web app / SaaS) ---
-  var bq = window.OGUY_CONFIG.beresq;
-  document.querySelectorAll('[data-beresq-button]').forEach(function (btn) {
+  // --- Antrify (web app / SaaS) ---
+  var bq = window.OGUY_CONFIG.antrify;
+  document.querySelectorAll('[data-antrify-button]').forEach(function (btn) {
     if (bq.releaseStatus === 'live') {
       btn.textContent = 'Coba Sekarang';
       btn.setAttribute('href', bq.appUrl);
@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
       btn.setAttribute('aria-disabled', 'true');
     }
   });
-  document.querySelectorAll('[data-beresq-price]').forEach(function (el) {
+  document.querySelectorAll('[data-antrify-price]').forEach(function (el) {
     el.textContent = bq.priceMonthly;
   });
 });
