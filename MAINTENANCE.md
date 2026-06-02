@@ -12,16 +12,16 @@ Nilai yang sering berubah ada di `config.js`:
 - `cekdulu.releaseStatus`: `"coming-soon"` sebelum rilis, `"live"` setelah rilis.
 - `cekdulu.playStoreUrl`: URL Google Play (dipakai saat status `live`).
 - `cekdulu.plusPrice`: harga CekDulu Plus.
-- `beresq.releaseStatus`: `"coming-soon"` sebelum live, `"live"` setelah web app bisa diakses.
-- `beresq.appUrl`: URL web app BeresQ (dipakai saat status `live`; dev/demo pakai subdomain Vercel).
-- `beresq.priceMonthly`: harga langganan BeresQ per bulan (mulai dari).
+- `antrify.releaseStatus`: `"coming-soon"` sebelum live, `"live"` setelah web app bisa diakses.
+- `antrify.appUrl`: URL web app Antrify (dipakai saat status `live`; dev/demo pakai subdomain Vercel).
+- `antrify.priceMonthly`: harga langganan Antrify per bulan (mulai dari).
 - `contactEmail`: email kontak.
 
 Tombol unduh/akses dan harga di seluruh halaman ikut menyesuaikan otomatis dari sini.
 
 > **Catatan penting:** CekDulu adalah aplikasi **Android (Play Store)**, sedangkan
-> BeresQ adalah **web app / SaaS** — tombolnya "Coba Sekarang" (mengarah ke
-> `beresq.appUrl`), bukan "Download di Google Play". BeresQ juga memproses data
+> Antrify adalah **web app / SaaS** — tombolnya "Coba Sekarang" (mengarah ke
+> `antrify.appUrl`), bukan "Download di Google Play". Antrify juga memproses data
 > pelanggan (nama, no HP) di server; CekDulu tidak. Jangan samakan keduanya.
 
 ## Kapan website perlu diperbarui
@@ -30,10 +30,10 @@ Tombol unduh/akses dan harga di seluruh halaman ikut menyesuaikan otomatis dari 
 | --- | --- |
 | CekDulu rilis di Play Store | Set `cekdulu.releaseStatus: "live"` + pastikan `playStoreUrl` benar |
 | CekDulu Plus diluncurkan / harga berubah | Perbarui `plusPrice` dan tabel perbandingan di `cekdulu.html` |
-| BeresQ web app sudah bisa diakses | Set `beresq.releaseStatus: "live"` + pastikan `beresq.appUrl` benar |
-| Harga langganan BeresQ berubah | Perbarui `beresq.priceMonthly` |
-| Ikon resmi BeresQ tersedia | Simpan ke `assets/` lalu ganti placeholder "Ikon menyusul" di `beresq.html`, `apps.html`, `index.html` |
-| BeresQ siap meluncur | Terbitkan kebijakan privasi BeresQ dan tautkan di `privacy.html` |
+| Antrify web app sudah bisa diakses | Set `antrify.releaseStatus: "live"` + pastikan `antrify.appUrl` benar |
+| Harga langganan Antrify berubah | Perbarui `antrify.priceMonthly` |
+| Ikon resmi Antrify tersedia | Simpan ke `assets/` lalu ganti placeholder "Ikon menyusul" di `antrify.html`, `apps.html`, `index.html` |
+| Antrify siap meluncur | Terbitkan kebijakan privasi Antrify dan tautkan di `privacy.html` |
 | Fitur besar baru yang ingin dipajang | Tambah deskripsi di halaman produk terkait |
 | Screenshot resmi tersedia | Ganti placeholder di bagian "Tampilan aplikasi" |
 | Perubahan disclaimer/privasi penting | Selaraskan teks disclaimer dan tautan privasi |
