@@ -1,0 +1,23 @@
+[
+  {"tld":".zip","score":8,"reason":"Ekstensi domain ini perlu dicek lebih hati-hati karena dapat menyerupai nama file.","note":"TLD ini dapat digunakan secara sah. Sinyal ini saja tidak cukup untuk menyimpulkan risiko tinggi."},
+  {"tld":".mov","score":8,"reason":"Ekstensi domain ini perlu dicek lebih hati-hati karena dapat menyerupai nama file video.","note":"TLD ini dapat digunakan secara sah. Sinyal ini saja tidak cukup untuk menyimpulkan risiko tinggi."},
+  {"tld":".top","score":7,"reason":"Domain ini perlu dicek ulang jika disertai permintaan mendesak atau data sensitif.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".click","score":7,"reason":"Nama TLD dapat mendorong pengguna untuk segera mengklik tautan.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".link","score":6,"reason":"Tujuan tautan perlu dicek ulang jika domain tidak dikenal.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".live","score":6,"reason":"Domain perlu dicek ulang jika digunakan untuk mengatasnamakan layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".site","score":6,"reason":"Domain perlu dicek ulang jika disertai ajakan login atau transfer.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".online","score":6,"reason":"Domain perlu dicek ulang jika tampil menyerupai merek resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".shop","score":6,"reason":"Domain perlu dicek ulang jika menawarkan promo yang terlalu menarik.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".store","score":6,"reason":"Domain perlu dicek ulang jika meminta pembayaran di luar kanal resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".website","score":6,"reason":"Domain perlu dicek ulang jika menyerupai situs layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".space","score":6,"reason":"Domain yang tidak dikenal perlu dicek sebelum dibuka.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".buzz","score":6,"reason":"Domain perlu dicek ulang jika disertai hadiah atau tekanan waktu.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".cam","score":6,"reason":"Domain perlu dicek ulang jika tidak sesuai dengan layanan yang disebutkan.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".icu","score":7,"reason":"Domain yang tidak dikenal perlu dicek melalui kanal resmi sebelum digunakan.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".rest","score":6,"reason":"Domain perlu dicek ulang jika disertai permintaan data pribadi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".quest","score":6,"reason":"Domain perlu dicek ulang jika digunakan untuk halaman login yang tidak dikenal.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".support","score":6,"reason":"Nama TLD dapat digunakan untuk menyerupai halaman bantuan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".help","score":6,"reason":"Nama TLD dapat digunakan untuk menyerupai halaman bantuan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".services","score":5,"reason":"Domain perlu dicek ulang jika mengatasnamakan layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."}
+]
+

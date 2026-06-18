@@ -1,0 +1,503 @@
+[
+  {
+    "name": "Modus OTP Bank Palsu",
+    "category": "bank_scam",
+    "requiredKeywords": ["otp"],
+    "optionalKeywords": ["bank", "rekening", "verifikasi", "akun akan diblokir"],
+    "brandCategories": ["bank", "e_wallet"],
+    "score": 45,
+    "explanation": "Pesan ini menyerupai modus yang meminta OTP dengan mengatasnamakan layanan keuangan.",
+    "safeAction": "Jangan berikan OTP. Buka aplikasi resmi secara manual atau hubungi kontak resmi."
+  },
+  {
+    "name": "Perubahan Tarif Bank melalui Tautan",
+    "category": "bank_scam",
+    "requiredKeywords": ["perubahan tarif bank"],
+    "optionalKeywords": ["klik link", "verifikasi rekening", "segera"],
+    "brandCategories": ["bank"],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai modus perubahan tarif bank yang mendorong pengguna membuka tautan.",
+    "safeAction": "Cek informasi tarif melalui aplikasi atau situs bank resmi. Jangan buka tautan dari chat."
+  },
+  {
+    "name": "Ancaman Blokir Rekening",
+    "category": "bank_scam",
+    "requiredKeywords": ["blokir rekening"],
+    "optionalKeywords": ["login di sini", "verifikasi rekening", "sekarang juga"],
+    "brandCategories": ["bank"],
+    "score": 38,
+    "explanation": "Ancaman pemblokiran rekening dapat digunakan untuk menekan pengguna agar segera bertindak.",
+    "safeAction": "Buka aplikasi bank secara manual dan hubungi nomor resmi bank jika perlu."
+  },
+  {
+    "name": "Notifikasi Transaksi Bank dengan Login",
+    "category": "bank_scam",
+    "requiredKeywords": ["transaksi mencurigakan"],
+    "optionalKeywords": ["login di sini", "klik link", "kode verifikasi"],
+    "brandCategories": ["bank"],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai notifikasi transaksi yang mengarahkan pengguna ke halaman login.",
+    "safeAction": "Cek mutasi melalui aplikasi bank resmi. Jangan login dari tautan pesan."
+  },
+  {
+    "name": "Refund Marketplace di Luar Aplikasi",
+    "category": "marketplace_scam",
+    "requiredKeywords": ["refund marketplace"],
+    "optionalKeywords": ["klik link", "isi formulir", "kode verifikasi"],
+    "brandCategories": ["marketplace"],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai proses refund marketplace yang dialihkan ke luar aplikasi resmi.",
+    "safeAction": "Periksa refund hanya melalui aplikasi marketplace dan pusat bantuan resmi."
+  },
+  {
+    "name": "Verifikasi Penjual dengan Biaya",
+    "category": "marketplace_scam",
+    "requiredKeywords": ["verifikasi toko"],
+    "optionalKeywords": ["bayar biaya admin", "transfer sekarang", "segera"],
+    "brandCategories": ["marketplace"],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai modus verifikasi toko atau penjual dengan permintaan biaya.",
+    "safeAction": "Gunakan menu resmi marketplace. Jangan transfer berdasarkan instruksi chat."
+  },
+  {
+    "name": "Pembayaran Marketplace di Luar Aplikasi",
+    "category": "marketplace_scam",
+    "requiredKeywords": ["bayar di luar aplikasi"],
+    "optionalKeywords": ["rekening tujuan", "transfer sekarang", "diskon"],
+    "brandCategories": ["marketplace"],
+    "score": 38,
+    "explanation": "Pesan ini mengarahkan pembayaran ke luar aplikasi marketplace sehingga perlindungan transaksi dapat hilang.",
+    "safeAction": "Lakukan pembayaran hanya melalui aplikasi marketplace resmi."
+  },
+  {
+    "name": "File APK Mengatasnamakan Kurir",
+    "category": "courier_scam",
+    "requiredKeywords": ["cek resi apk"],
+    "optionalKeywords": ["paket tertahan", "alamat tidak lengkap", "unduh file"],
+    "brandCategories": ["courier_logistics"],
+    "score": 52,
+    "explanation": "Pesan ini menyerupai modus kurir palsu yang mengirim file APK.",
+    "safeAction": "Jangan buka atau pasang APK. Cek resi hanya melalui aplikasi atau situs ekspedisi resmi."
+  },
+  {
+    "name": "Foto Paket Berupa APK",
+    "category": "courier_scam",
+    "requiredKeywords": ["foto paket apk"],
+    "optionalKeywords": ["konfirmasi kurir", "paket gagal dikirim"],
+    "brandCategories": ["courier_logistics"],
+    "score": 52,
+    "explanation": "Pesan ini menyerupai modus yang menyamarkan file APK sebagai foto paket.",
+    "safeAction": "Jangan buka file. Hubungi ekspedisi melalui kanal resmi jika perlu."
+  },
+  {
+    "name": "Biaya Tambahan Pengiriman",
+    "category": "courier_scam",
+    "requiredKeywords": ["biaya pengiriman tambahan"],
+    "optionalKeywords": ["paket tertahan", "bayar melalui qris", "klik link"],
+    "brandCategories": ["courier_logistics"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai permintaan biaya pengiriman tambahan melalui chat.",
+    "safeAction": "Cek status paket melalui situs ekspedisi resmi dan jangan bayar melalui tautan pesan."
+  },
+  {
+    "name": "Bansos dengan Formulir Tidak Dikenal",
+    "category": "government_scam",
+    "requiredKeywords": ["bansos cair"],
+    "optionalKeywords": ["isi formulir", "klik link", "pemutakhiran nik"],
+    "brandCategories": ["government_service"],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai modus bantuan sosial yang mengarahkan pengguna ke formulir tidak terverifikasi.",
+    "safeAction": "Periksa bantuan melalui portal pemerintah resmi. Jangan masukkan data sensitif dari tautan pesan."
+  },
+  {
+    "name": "Tilang Elektronik Berupa APK",
+    "category": "government_scam",
+    "requiredKeywords": ["surat tilang apk"],
+    "optionalKeywords": ["tilang elektronik", "unduh file", "segera"],
+    "brandCategories": ["government_service"],
+    "score": 52,
+    "explanation": "Pesan ini menyerupai modus tilang palsu yang mengirim file APK.",
+    "safeAction": "Jangan buka atau pasang APK. Cek informasi melalui kanal resmi kepolisian."
+  },
+  {
+    "name": "Denda Pajak Mendesak",
+    "category": "government_scam",
+    "requiredKeywords": ["denda pajak"],
+    "optionalKeywords": ["transfer sekarang", "klik link", "final warning"],
+    "brandCategories": ["government_service"],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai permintaan pembayaran pajak mendadak yang perlu diverifikasi.",
+    "safeAction": "Cek tagihan melalui portal pajak resmi. Jangan transfer berdasarkan instruksi chat."
+  },
+  {
+    "name": "Status BPJS Diblokir",
+    "category": "government_scam",
+    "requiredKeywords": ["bpjs diblokir"],
+    "optionalKeywords": ["update data", "klik link", "bayar biaya admin"],
+    "brandCategories": ["government_service"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai modus pembaruan BPJS yang mengarahkan pengguna ke tautan atau pembayaran.",
+    "safeAction": "Cek status melalui aplikasi atau kontak BPJS resmi."
+  },
+  {
+    "name": "Hadiah dengan Biaya Admin",
+    "category": "reward_lure",
+    "requiredKeywords": ["klaim hadiah"],
+    "optionalKeywords": ["bayar biaya admin", "rekening tujuan", "sekarang juga"],
+    "brandCategories": [],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai modus hadiah yang meminta biaya sebelum hadiah diberikan.",
+    "safeAction": "Jangan transfer biaya. Cek program hadiah melalui kanal resmi penyelenggara."
+  },
+  {
+    "name": "Voucher Gratis dengan Tautan",
+    "category": "reward_lure",
+    "requiredKeywords": ["voucher gratis"],
+    "optionalKeywords": ["klik link", "login di sini", "kode verifikasi"],
+    "brandCategories": ["marketplace", "e_wallet", "telco"],
+    "score": 30,
+    "explanation": "Pesan ini menyerupai promo voucher yang mengarahkan pengguna ke tautan tidak terverifikasi.",
+    "safeAction": "Cek promo melalui aplikasi resmi. Jangan login dari tautan pesan."
+  },
+  {
+    "name": "Pengambilalihan WhatsApp dengan Kode Login",
+    "category": "account_takeover",
+    "requiredKeywords": ["kode login whatsapp"],
+    "optionalKeywords": ["kode verifikasi", "otp", "segera"],
+    "brandCategories": ["social_media"],
+    "score": 48,
+    "explanation": "Pesan ini menyerupai upaya meminta kode login WhatsApp untuk mengambil alih akun.",
+    "safeAction": "Jangan bagikan kode login. Aktifkan verifikasi dua langkah melalui aplikasi resmi."
+  },
+  {
+    "name": "Penautan Perangkat Tidak Dikenal",
+    "category": "account_takeover",
+    "requiredKeywords": ["tautkan perangkat"],
+    "optionalKeywords": ["scan qr code", "kode verifikasi", "perangkat baru"],
+    "brandCategories": ["social_media", "email_provider"],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai ajakan menautkan perangkat yang dapat membuka akses akun.",
+    "safeAction": "Periksa perangkat tertaut hanya dari pengaturan aplikasi resmi."
+  },
+  {
+    "name": "Dukungan Palsu dengan AnyDesk",
+    "category": "fake_support",
+    "requiredKeywords": ["anydesk"],
+    "optionalKeywords": ["remote access", "petugas bank", "kode verifikasi"],
+    "brandCategories": ["bank", "e_wallet", "global_tech"],
+    "score": 48,
+    "explanation": "Pesan ini menyerupai modus bantuan palsu yang meminta akses jarak jauh ke perangkat.",
+    "safeAction": "Jangan pasang aplikasi remote access. Hubungi pusat bantuan resmi sendiri."
+  },
+  {
+    "name": "Dukungan Palsu dengan Berbagi Layar",
+    "category": "fake_support",
+    "requiredKeywords": ["screen sharing"],
+    "optionalKeywords": ["official support", "otp", "refund assistance"],
+    "brandCategories": ["bank", "e_wallet", "marketplace", "global_tech"],
+    "score": 42,
+    "explanation": "Pesan ini menyerupai dukungan palsu yang meminta pengguna membagikan layar.",
+    "safeAction": "Jangan bagikan layar atau kode rahasia. Hubungi bantuan melalui aplikasi resmi."
+  },
+  {
+    "name": "Investasi dengan Jaminan Profit",
+    "category": "investment_scam",
+    "requiredKeywords": ["guaranteed profit"],
+    "optionalKeywords": ["limited investment slot", "transfer sekarang", "deposit"],
+    "brandCategories": [],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai penawaran investasi dengan jaminan keuntungan yang perlu diwaspadai.",
+    "safeAction": "Jangan transfer dana sebelum mengecek legalitas dan risiko melalui kanal regulator resmi."
+  },
+  {
+    "name": "Investasi Profit Harian",
+    "category": "investment_scam",
+    "requiredKeywords": ["profit harian"],
+    "optionalKeywords": ["tanpa risiko", "titip dana", "return tinggi"],
+    "brandCategories": [],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai penawaran investasi dengan janji profit harian.",
+    "safeAction": "Periksa legalitas penyedia dan jangan mengambil keputusan karena janji keuntungan cepat."
+  },
+  {
+    "name": "Grup Sinyal Trading VIP",
+    "category": "investment_scam",
+    "requiredKeywords": ["trading signal vip"],
+    "optionalKeywords": ["guaranteed profit", "deposit required", "limited time"],
+    "brandCategories": [],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai ajakan grup trading eksklusif dengan janji keuntungan.",
+    "safeAction": "Jangan kirim deposit sebelum memeriksa legalitas dan risikonya."
+  },
+  {
+    "name": "Lowongan Tugas Komisi",
+    "category": "job_scam",
+    "requiredKeywords": ["tugas like video"],
+    "optionalKeywords": ["komisi tugas", "deposit kerja", "telegram"],
+    "brandCategories": [],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai modus lowongan palsu dengan tugas sederhana dan permintaan deposit.",
+    "safeAction": "Jangan transfer deposit. Cek lowongan melalui situs resmi perusahaan."
+  },
+  {
+    "name": "Lowongan dengan Deposit Alat",
+    "category": "job_scam",
+    "requiredKeywords": ["equipment deposit"],
+    "optionalKeywords": ["remote job offer", "pay training fee", "urgent"],
+    "brandCategories": [],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai lowongan yang meminta deposit sebelum pekerjaan dimulai.",
+    "safeAction": "Jangan membayar deposit. Verifikasi perusahaan melalui situs resmi."
+  },
+  {
+    "name": "Rekrutmen WhatsApp dengan Biaya",
+    "category": "job_scam",
+    "requiredKeywords": ["lowongan kerja whatsapp"],
+    "optionalKeywords": ["biaya interview", "biaya pelatihan", "transfer sekarang"],
+    "brandCategories": [],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai proses rekrutmen chat yang meminta biaya.",
+    "safeAction": "Cek lowongan di situs resmi perusahaan dan jangan membayar biaya rekrutmen."
+  },
+  {
+    "name": "Hubungan Online Meminta Uang Darurat",
+    "category": "romance_scam",
+    "requiredKeywords": ["sayang kirim uang"],
+    "optionalKeywords": ["butuh uang darurat", "biaya rumah sakit", "jangan bilang keluarga"],
+    "brandCategories": [],
+    "score": 40,
+    "explanation": "Pesan ini menyerupai tekanan emosional dalam hubungan online untuk meminta uang.",
+    "safeAction": "Jangan kirim uang. Bicarakan permintaan tersebut dengan keluarga atau orang tepercaya."
+  },
+  {
+    "name": "Hadiah dari Kenalan Online Tertahan Bea Cukai",
+    "category": "romance_scam",
+    "requiredKeywords": ["hadiah tertahan bea cukai"],
+    "optionalKeywords": ["kirim uang", "biaya bea cukai", "jangan bilang keluarga"],
+    "brandCategories": [],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai modus hadiah dari kenalan online yang meminta biaya tambahan.",
+    "safeAction": "Jangan transfer biaya. Minta bantuan keluarga untuk mengecek situasinya."
+  },
+  {
+    "name": "Validasi Wallet Palsu",
+    "category": "crypto_scam",
+    "requiredKeywords": ["wallet validation"],
+    "optionalKeywords": ["connect your wallet", "recovery phrase", "verify now"],
+    "brandCategories": ["crypto_exchange"],
+    "score": 44,
+    "explanation": "Pesan ini menyerupai situs validasi wallet yang dapat meminta akses atau data sensitif.",
+    "safeAction": "Jangan hubungkan wallet. Buka aplikasi resmi secara manual."
+  },
+  {
+    "name": "Permintaan Seed Phrase Wallet",
+    "category": "crypto_scam",
+    "requiredKeywords": ["seed phrase wallet"],
+    "optionalKeywords": ["verifikasi wallet", "sinkronisasi wallet", "urgent"],
+    "brandCategories": ["crypto_exchange"],
+    "score": 55,
+    "explanation": "Pesan ini meminta seed phrase wallet, yaitu data sangat sensitif yang tidak boleh dibagikan.",
+    "safeAction": "Jangan berikan seed phrase atau private key kepada siapa pun."
+  },
+  {
+    "name": "Airdrop dengan Connect Wallet",
+    "category": "crypto_scam",
+    "requiredKeywords": ["free airdrop"],
+    "optionalKeywords": ["connect your wallet", "claim token", "limited time"],
+    "brandCategories": ["crypto_exchange"],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai promo airdrop yang mendorong pengguna menghubungkan wallet.",
+    "safeAction": "Cek proyek melalui kanal resmi dan jangan hubungkan wallet dari tautan pesan."
+  },
+  {
+    "name": "Permintaan Kirim USDT",
+    "category": "crypto_scam",
+    "requiredKeywords": ["kirim usdt"],
+    "optionalKeywords": ["profit harian", "deposit", "segera"],
+    "brandCategories": ["crypto_exchange"],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai permintaan transfer aset kripto yang perlu diverifikasi dengan hati-hati.",
+    "safeAction": "Jangan kirim aset sebelum mengecek tujuan dan pihak terkait melalui kanal resmi."
+  },
+  {
+    "name": "Halaman Login dari Pesan",
+    "category": "phishing_action",
+    "requiredKeywords": ["login di sini"],
+    "optionalKeywords": ["klik link", "verifikasi sekarang", "akun akan diblokir"],
+    "brandCategories": ["bank", "e_wallet", "email_provider", "social_media", "global_tech"],
+    "score": 34,
+    "explanation": "Pesan ini mengarahkan pengguna ke halaman login melalui tautan yang perlu dicek ulang.",
+    "safeAction": "Jangan login dari tautan pesan. Buka aplikasi atau situs resmi secara manual."
+  },
+  {
+    "name": "Formulir Verifikasi Identitas",
+    "category": "phishing_action",
+    "requiredKeywords": ["konfirmasi identitas"],
+    "optionalKeywords": ["isi formulir", "update data", "klik link"],
+    "brandCategories": ["government_service", "bank", "e_wallet"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai formulir verifikasi identitas yang perlu dicek sumbernya.",
+    "safeAction": "Jangan masukkan data sensitif sebelum memastikan domain dan kanal resmi."
+  },
+  {
+    "name": "QR Code untuk Verifikasi Mendesak",
+    "category": "phishing_action",
+    "requiredKeywords": ["scan qr code"],
+    "optionalKeywords": ["verifikasi sekarang", "login di sini", "segera"],
+    "brandCategories": ["bank", "e_wallet", "payment_platform"],
+    "score": 32,
+    "explanation": "Pesan ini mendorong pengguna memindai QR code untuk proses verifikasi yang perlu dicek ulang.",
+    "safeAction": "Jangan pindai QR code sebelum memastikan sumber dan tujuannya."
+  },
+  {
+    "name": "Lampiran APK dari Pesan",
+    "category": "apk_scam",
+    "requiredKeywords": ["file apk"],
+    "optionalKeywords": ["unduh file", "install apk", "segera"],
+    "brandCategories": [],
+    "score": 48,
+    "explanation": "Pesan ini mengirim atau mengarahkan pengguna ke file APK dari sumber yang tidak terverifikasi.",
+    "safeAction": "Jangan buka atau pasang APK. Unduh aplikasi hanya dari toko aplikasi resmi."
+  },
+  {
+    "name": "Invoice Berupa APK",
+    "category": "apk_scam",
+    "requiredKeywords": ["invoice apk"],
+    "optionalKeywords": ["unduh file", "tagihan", "segera"],
+    "brandCategories": [],
+    "score": 50,
+    "explanation": "Pesan ini menyerupai modus yang menyamarkan APK sebagai invoice.",
+    "safeAction": "Jangan buka file APK. Minta invoice dalam format aman melalui kanal resmi."
+  },
+  {
+    "name": "Undangan Pernikahan Berupa APK",
+    "category": "apk_scam",
+    "requiredKeywords": ["undangan pernikahan apk"],
+    "optionalKeywords": ["install this app", "buka tautan"],
+    "brandCategories": [],
+    "score": 52,
+    "explanation": "Pesan ini menyerupai modus yang menyamarkan APK sebagai undangan.",
+    "safeAction": "Jangan buka atau pasang file APK dari chat."
+  },
+  {
+    "name": "Pemutusan Layanan Utilitas",
+    "category": "threat",
+    "requiredKeywords": ["layanan diputus"],
+    "optionalKeywords": ["transfer sekarang", "bayar melalui qris", "segera"],
+    "brandCategories": ["utility"],
+    "score": 34,
+    "explanation": "Pesan ini menyerupai ancaman pemutusan layanan yang meminta pembayaran segera.",
+    "safeAction": "Cek tagihan melalui aplikasi atau situs utilitas resmi."
+  },
+  {
+    "name": "Hadiah Telco dengan Tautan",
+    "category": "reward_lure",
+    "requiredKeywords": ["hadiah gratis"],
+    "optionalKeywords": ["voucher gratis", "klik link", "kode otp"],
+    "brandCategories": ["telco"],
+    "score": 30,
+    "explanation": "Pesan ini menyerupai promo telco yang mengarahkan pengguna ke tautan dan meminta data.",
+    "safeAction": "Cek promo melalui aplikasi operator resmi. Jangan berikan kode OTP."
+  },
+  {
+    "name": "Verifikasi Akun Media Sosial",
+    "category": "account_takeover",
+    "requiredKeywords": ["kode verifikasi"],
+    "optionalKeywords": ["secure your account", "unknown login attempt", "klik link"],
+    "brandCategories": ["social_media"],
+    "score": 36,
+    "explanation": "Pesan ini menyerupai upaya meminta kode verifikasi akun media sosial.",
+    "safeAction": "Jangan bagikan kode. Periksa keamanan akun melalui aplikasi resmi."
+  },
+  {
+    "name": "Reset Password Email dari Tautan",
+    "category": "account_takeover",
+    "requiredKeywords": ["reset password here"],
+    "optionalKeywords": ["unknown login attempt", "click this link", "immediately"],
+    "brandCategories": ["email_provider"],
+    "score": 36,
+    "explanation": "Pesan ini mengarahkan reset password email melalui tautan yang perlu dicek ulang.",
+    "safeAction": "Buka aplikasi email atau situs resmi secara manual untuk mengganti password."
+  },
+  {
+    "name": "Refund Travel melalui Chat",
+    "category": "payment_request",
+    "requiredKeywords": ["refund assistance"],
+    "optionalKeywords": ["processing fee", "click this link", "verification code"],
+    "brandCategories": ["transport_travel"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai bantuan refund perjalanan yang dialihkan ke chat atau tautan.",
+    "safeAction": "Periksa refund melalui aplikasi travel resmi dan jangan membayar biaya dari chat."
+  },
+  {
+    "name": "Tautan Cloud Meminta Login",
+    "category": "phishing_action",
+    "requiredKeywords": ["login here"],
+    "optionalKeywords": ["open the link", "download attachment", "verify now"],
+    "brandCategories": ["cloud_storage", "email_provider"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai tautan dokumen cloud yang meminta login pada halaman tidak terverifikasi.",
+    "safeAction": "Buka layanan cloud resmi secara manual dan cek pengirim dokumen."
+  },
+  {
+    "name": "Ancaman Aparat dengan Pembayaran",
+    "category": "threat",
+    "requiredKeywords": ["surat penangkapan"],
+    "optionalKeywords": ["pay penalty", "transfer sekarang", "final warning"],
+    "brandCategories": ["government_service"],
+    "score": 42,
+    "explanation": "Pesan ini menyerupai ancaman aparat yang meminta pembayaran mendesak.",
+    "safeAction": "Jangan transfer. Hubungi instansi melalui kontak resmi yang Anda cari sendiri."
+  },
+  {
+    "name": "Penagihan Mendesak dengan Ancaman",
+    "category": "threat",
+    "requiredKeywords": ["debt collector"],
+    "optionalKeywords": ["final notice", "pay now", "legal action"],
+    "brandCategories": ["payment_platform"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai penagihan mendesak dengan tekanan atau ancaman.",
+    "safeAction": "Cek tagihan melalui kanal resmi dan minta bantuan pihak tepercaya jika diperlukan."
+  },
+  {
+    "name": "Pembayaran Gift Card",
+    "category": "payment_request",
+    "requiredKeywords": ["gift card payment"],
+    "optionalKeywords": ["urgent", "send money", "keep this secret"],
+    "brandCategories": [],
+    "score": 40,
+    "explanation": "Pesan ini meminta pembayaran menggunakan gift card, metode yang perlu diwaspadai.",
+    "safeAction": "Jangan membeli atau mengirim kode gift card berdasarkan instruksi pesan."
+  },
+  {
+    "name": "Pemulihan Akun dengan Kode Rahasia",
+    "category": "account_takeover",
+    "requiredKeywords": ["account recovery"],
+    "optionalKeywords": ["verification code", "login code", "respond now"],
+    "brandCategories": ["email_provider", "social_media", "global_tech"],
+    "score": 38,
+    "explanation": "Pesan ini menyerupai proses pemulihan akun yang meminta kode rahasia.",
+    "safeAction": "Jangan bagikan kode. Jalankan pemulihan akun dari aplikasi atau situs resmi."
+  },
+  {
+    "name": "Pembayaran QRIS Mendesak",
+    "category": "payment_request",
+    "requiredKeywords": ["bayar melalui qris"],
+    "optionalKeywords": ["transfer sekarang", "dalam 5 menit", "biaya penanganan"],
+    "brandCategories": ["e_wallet", "payment_platform"],
+    "score": 32,
+    "explanation": "Pesan ini menyerupai permintaan pembayaran QRIS yang dibatasi waktu.",
+    "safeAction": "Periksa nama penerima dan tujuan pembayaran. Jangan membayar karena tekanan waktu."
+  },
+  {
+    "name": "Kode OTP untuk Refund",
+    "category": "marketplace_scam",
+    "requiredKeywords": ["otp"],
+    "optionalKeywords": ["refund marketplace", "bantuan refund", "kode verifikasi"],
+    "brandCategories": ["marketplace", "e_wallet"],
+    "score": 46,
+    "explanation": "Pesan ini menyerupai proses refund palsu yang meminta OTP atau kode verifikasi.",
+    "safeAction": "Jangan berikan OTP. Gunakan pusat bantuan resmi di dalam aplikasi."
+  }
+]
+

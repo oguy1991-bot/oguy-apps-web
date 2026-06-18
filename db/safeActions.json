@@ -1,0 +1,139 @@
+[
+  {
+    "category": "general",
+    "title": "Cek ulang melalui kanal resmi",
+    "actions": [
+      "Jangan klik tautan dari pesan jika Anda belum yakin.",
+      "Buka aplikasi resmi secara manual atau ketik alamat situs resmi sendiri.",
+      "Hubungi layanan pelanggan melalui kontak yang tercantum di aplikasi atau situs resmi.",
+      "Jangan terburu-buru mengambil keputusan karena tekanan waktu."
+    ]
+  },
+  {
+    "category": "sensitive_code",
+    "title": "Jaga kode rahasia",
+    "actions": [
+      "Jangan bagikan OTP, PIN, password, CVV, atau seed phrase kepada siapa pun.",
+      "Jangan memasukkan kode rahasia ke formulir dari tautan yang dikirim lewat chat.",
+      "Jika sudah terlanjur membagikan data, segera hubungi kanal resmi penyedia layanan."
+    ]
+  },
+  {
+    "category": "phishing_action",
+    "title": "Jangan buka tautan mencurigakan",
+    "actions": [
+      "Jangan membuka tautan atau mengunduh file dari pengirim yang belum terverifikasi.",
+      "Periksa ejaan domain dan bandingkan dengan situs resmi.",
+      "Buka aplikasi resmi secara manual untuk mengecek notifikasi akun."
+    ]
+  },
+  {
+    "category": "bank_scam",
+    "title": "Amankan rekening",
+    "actions": [
+      "Jangan bagikan OTP, PIN, nomor kartu lengkap, atau CVV.",
+      "Jangan transfer ke rekening yang dikirim lewat chat tanpa verifikasi.",
+      "Hubungi bank melalui nomor resmi di kartu, aplikasi, atau situs resmi."
+    ]
+  },
+  {
+    "category": "payment_request",
+    "title": "Verifikasi sebelum membayar",
+    "actions": [
+      "Periksa nama penerima dan nominal sebelum melakukan pembayaran.",
+      "Jangan bayar biaya tambahan yang tidak muncul di aplikasi resmi.",
+      "Minta waktu untuk mengecek ulang melalui kanal resmi."
+    ]
+  },
+  {
+    "category": "courier_scam",
+    "title": "Cek status paket secara manual",
+    "actions": [
+      "Jangan mengunduh APK atau file dari pesan kurir.",
+      "Masukkan nomor resi hanya di aplikasi atau situs resmi ekspedisi.",
+      "Jangan bayar biaya kecil melalui tautan yang dikirim lewat chat."
+    ]
+  },
+  {
+    "category": "marketplace_scam",
+    "title": "Tetap di dalam aplikasi marketplace",
+    "actions": [
+      "Jangan pindahkan pembayaran atau percakapan penting ke luar aplikasi.",
+      "Jangan klik tautan refund atau verifikasi yang dikirim lewat chat pribadi.",
+      "Gunakan pusat bantuan resmi di dalam aplikasi marketplace."
+    ]
+  },
+  {
+    "category": "government_scam",
+    "title": "Periksa portal pemerintah",
+    "actions": [
+      "Pastikan domain layanan pemerintah sesuai dengan kanal resmi.",
+      "Jangan bayar denda atau tagihan dari pesan mendadak sebelum mengecek portal resmi.",
+      "Hubungi instansi terkait melalui kontak resmi jika ada keraguan."
+    ]
+  },
+  {
+    "category": "investment_scam",
+    "title": "Waspadai janji keuntungan",
+    "actions": [
+      "Jangan transfer dana karena janji keuntungan cepat atau tanpa risiko.",
+      "Periksa legalitas penyedia melalui kanal regulator resmi.",
+      "Jangan mengambil keputusan hanya berdasarkan screenshot testimoni."
+    ]
+  },
+  {
+    "category": "crypto_scam",
+    "title": "Lindungi aset kripto",
+    "actions": [
+      "Jangan pernah membagikan seed phrase atau private key.",
+      "Jangan menghubungkan wallet ke situs yang dikirim lewat pesan pribadi.",
+      "Buka aplikasi exchange atau wallet resmi secara manual."
+    ]
+  },
+  {
+    "category": "job_scam",
+    "title": "Cek lowongan sebelum membayar",
+    "actions": [
+      "Jangan membayar biaya admin, deposit, atau pembelian alat untuk memulai pekerjaan.",
+      "Periksa lowongan pada situs resmi perusahaan.",
+      "Waspadai rekrutmen yang hanya dilakukan lewat chat pribadi."
+    ]
+  },
+  {
+    "category": "romance_scam",
+    "title": "Jangan kirim uang karena tekanan emosional",
+    "actions": [
+      "Jangan kirim uang kepada kenalan online yang belum pernah diverifikasi.",
+      "Bicarakan permintaan tersebut dengan keluarga atau orang tepercaya.",
+      "Hentikan percakapan jika muncul tekanan, ancaman, atau rasa bersalah."
+    ]
+  },
+  {
+    "category": "fake_support",
+    "title": "Hubungi bantuan resmi sendiri",
+    "actions": [
+      "Jangan mengikuti instruksi remote access dari akun bantuan yang menghubungi lebih dulu.",
+      "Cari halaman bantuan dari aplikasi atau situs resmi.",
+      "Jangan membagikan kode verifikasi kepada petugas bantuan."
+    ]
+  },
+  {
+    "category": "apk_scam",
+    "title": "Jangan instal file APK dari chat",
+    "actions": [
+      "Jangan membuka atau memasang file APK dari WhatsApp, SMS, atau email.",
+      "Unduh aplikasi hanya dari toko aplikasi resmi.",
+      "Jika sudah menginstal file mencurigakan, putuskan koneksi dan minta bantuan teknis tepercaya."
+    ]
+  },
+  {
+    "category": "account_takeover",
+    "title": "Amankan akun",
+    "actions": [
+      "Ganti password melalui aplikasi atau situs resmi.",
+      "Keluar dari sesi yang tidak dikenal jika fitur tersedia.",
+      "Aktifkan autentikasi dua langkah melalui pengaturan resmi."
+    ]
+  }
+]
+

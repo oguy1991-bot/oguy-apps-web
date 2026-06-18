@@ -1,0 +1,22 @@
+[
+  {"domain":"bit.ly","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"tinyurl.com","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"t.co","score":5,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"goo.gl","score":6,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"ow.ly","score":6,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"is.gd","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"buff.ly","score":6,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"cutt.ly","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"shorturl.at","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"rb.gy","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"s.id","score":6,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"bit.do","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"rebrand.ly","score":6,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"tiny.cc","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"lnkd.in","score":5,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"youtu.be","score":4,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"wa.me","score":4,"reason":"Tautan singkat dapat membuka percakapan WhatsApp. Shortlink tidak selalu berbahaya, tetapi nomor tujuan perlu dicek ulang."},
+  {"domain":"maps.app.goo.gl","score":4,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"forms.gle","score":5,"reason":"Shortlink formulir tidak selalu berbahaya, tetapi jangan masukkan data sensitif sebelum mengecek pengirimnya."},
+  {"domain":"qrco.de","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."}
+]
