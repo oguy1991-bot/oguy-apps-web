@@ -9,8 +9,8 @@ URL dasar (GitHub Pages): `https://oguy1991-bot.github.io/oguy-apps-web/db/`
 ## Cara memperbarui database (tanpa update aplikasi)
 
 1. Edit data di project CekDulu (`K:\Project Code\CekDulu\data\`).
-2. **Naikkan `version`** di `databaseMeta.json` (mis. `0.1.0` → `0.1.1`) — wajib,
-   agar aplikasi mendeteksi ada pembaruan.
+2. **Naikkan `version`** di `databaseMeta.json` (versi saat ini `0.2.0`, mis.
+   `0.2.0` → `0.2.1`) — wajib, agar aplikasi mendeteksi ada pembaruan.
 3. Jalankan `npm run validate:db` di project CekDulu (pastikan valid).
 4. Salin 8 berkas berikut ke folder ini lalu commit + push:
    `databaseMeta.json, officialDomains.json, scamKeywords.json, suspiciousTlds.json,

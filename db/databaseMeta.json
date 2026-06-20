@@ -1,7 +1,7 @@
 {
   "name": "CekDulu Local Scam Detection Starter Database",
-  "version": "0.1.0",
-  "updatedAt": "2026-06-02",
+  "version": "0.2.0",
+  "updatedAt": "2026-06-20",
   "locale": "id-ID",
   "offlineFirst": true,
   "detectionMethod": "local-json-rule-based",
@@ -9,14 +9,14 @@
   "manualReviewRequired": {
     "officialDomains": false,
     "blacklistedDomains": true,
-    "notes": "Daftar domain resmi telah ditinjau CEO. Setiap penambahan blacklist domain nyata tetap perlu persetujuan CEO sebelum rilis produksi."
+    "notes": "98 domain resmi telah ditinjau dan disetujui CEO (79 awal + 19 baru v0.2.0). Setiap penambahan blacklist domain nyata tetap perlu persetujuan CEO sebelum rilis produksi."
   },
   "files": {
-    "officialDomains.json": "0.1.0",
-    "scamKeywords.json": "0.1.0",
-    "suspiciousTlds.json": "0.1.0",
-    "shortenerDomains.json": "0.1.0",
-    "scamPatterns.json": "0.1.0",
+    "officialDomains.json": "0.2.0",
+    "scamKeywords.json": "0.2.0",
+    "suspiciousTlds.json": "0.2.0",
+    "shortenerDomains.json": "0.2.0",
+    "scamPatterns.json": "0.2.0",
     "safeActions.json": "0.1.0",
     "replyTemplates.json": "0.1.0",
     "blacklistedDomains.sample.json": "0.1.0"

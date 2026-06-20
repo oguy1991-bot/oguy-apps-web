@@ -18,5 +18,13 @@
   {"domain":"wa.me","score":4,"reason":"Tautan singkat dapat membuka percakapan WhatsApp. Shortlink tidak selalu berbahaya, tetapi nomor tujuan perlu dicek ulang."},
   {"domain":"maps.app.goo.gl","score":4,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
   {"domain":"forms.gle","score":5,"reason":"Shortlink formulir tidak selalu berbahaya, tetapi jangan masukkan data sensitif sebelum mengecek pengirimnya."},
-  {"domain":"qrco.de","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."}
+  {"domain":"qrco.de","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"v.gd","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"gg.gg","score":8,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"shorte.st","score":8,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"adf.ly","score":8,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"ouo.io","score":8,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"clck.ru","score":7,"reason":"Tautan pendek menyembunyikan tujuan akhir. Shortlink tidak selalu berbahaya, tetapi sebaiknya dicek ulang sebelum dibuka."},
+  {"domain":"linktr.ee","score":5,"reason":"Tautan ini menggabungkan banyak tujuan. Tidak selalu berbahaya, tetapi tujuan akhir perlu dicek sebelum dibuka."},
+  {"domain":"t.me","score":5,"reason":"Tautan singkat dapat membuka percakapan atau kanal Telegram. Tidak selalu berbahaya, tetapi tujuannya perlu dicek ulang."}
 ]

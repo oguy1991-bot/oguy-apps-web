@@ -77,6 +77,25 @@
   {"brand":"Pintu","category":"crypto_exchange","country":"ID","domains":["pintu.co.id"],"aliases":["pintu","pintu crypto"],"riskWeight":35,"needsReview":false},
   {"brand":"Binance","category":"crypto_exchange","country":"KY","domains":["binance.com"],"aliases":["binance"],"riskWeight":35,"needsReview":false},
   {"brand":"Coinbase","category":"crypto_exchange","country":"US","domains":["coinbase.com"],"aliases":["coinbase"],"riskWeight":35,"needsReview":false},
-  {"brand":"Kraken","category":"crypto_exchange","country":"US","domains":["kraken.com"],"aliases":["kraken","kraken exchange"],"riskWeight":35,"needsReview":false}
+  {"brand":"Kraken","category":"crypto_exchange","country":"US","domains":["kraken.com"],"aliases":["kraken","kraken exchange"],"riskWeight":35,"needsReview":false},
+  {"brand":"Bea Cukai","category":"government_service","country":"ID","domains":["beacukai.go.id"],"aliases":["bea cukai","ditjen bea cukai","djbc"],"riskWeight":35,"needsReview":false},
+  {"brand":"Pertamina","category":"utility","country":"ID","domains":["pertamina.com","mypertamina.id"],"aliases":["pertamina","mypertamina","my pertamina"],"riskWeight":30,"needsReview":false},
+  {"brand":"Pegadaian","category":"bank","country":"ID","domains":["pegadaian.co.id"],"aliases":["pegadaian","pt pegadaian"],"riskWeight":35,"needsReview":false},
+  {"brand":"J&T Express","category":"courier_logistics","country":"ID","domains":["jet.co.id"],"aliases":["j&t","jnt","j&t express"],"riskWeight":30,"needsReview":false},
+  {"brand":"Kartu Prakerja","category":"education_public_service","country":"ID","domains":["prakerja.go.id"],"aliases":["prakerja","kartu prakerja"],"riskWeight":30,"needsReview":false},
+  {"brand":"Kementerian Sosial","category":"government_service","country":"ID","domains":["kemensos.go.id"],"aliases":["kemensos","kementerian sosial","dtks"],"riskWeight":35,"needsReview":false},
+  {"brand":"Dukcapil","category":"government_service","country":"ID","domains":["dukcapil.kemendagri.go.id"],"aliases":["dukcapil","disdukcapil"],"riskWeight":35,"needsReview":false},
+  {"brand":"Indomaret","category":"marketplace","country":"ID","domains":["indomaret.co.id"],"aliases":["indomaret"],"riskWeight":30,"needsReview":false},
+  {"brand":"Alfamart","category":"marketplace","country":"ID","domains":["alfamart.co.id"],"aliases":["alfamart"],"riskWeight":30,"needsReview":false},
+  {"brand":"Kredivo","category":"payment_platform","country":"ID","domains":["kredivo.com"],"aliases":["kredivo"],"riskWeight":30,"needsReview":false},
+  {"brand":"Akulaku","category":"payment_platform","country":"ID","domains":["akulaku.com"],"aliases":["akulaku"],"riskWeight":30,"needsReview":false},
+  {"brand":"Home Credit Indonesia","category":"payment_platform","country":"ID","domains":["homecredit.co.id"],"aliases":["home credit","homecredit"],"riskWeight":30,"needsReview":false},
+  {"brand":"Flip","category":"payment_platform","country":"ID","domains":["flip.id"],"aliases":["flip.id"],"riskWeight":30,"needsReview":false},
+  {"brand":"Tokocrypto","category":"crypto_exchange","country":"ID","domains":["tokocrypto.com"],"aliases":["tokocrypto"],"riskWeight":35,"needsReview":false},
+  {"brand":"Maybank Indonesia","category":"bank","country":"ID","domains":["maybank.co.id"],"aliases":["maybank","maybank indonesia"],"riskWeight":35,"needsReview":false},
+  {"brand":"Bank BTN","category":"bank","country":"ID","domains":["btn.co.id"],"aliases":["btn","bank btn"],"riskWeight":35,"needsReview":false},
+  {"brand":"Jenius","category":"bank","country":"ID","domains":["jenius.com"],"aliases":["jenius","btpn"],"riskWeight":35,"needsReview":false},
+  {"brand":"OCBC Indonesia","category":"bank","country":"ID","domains":["ocbc.id"],"aliases":["ocbc","ocbc nisp"],"riskWeight":35,"needsReview":false},
+  {"brand":"Allo Bank","category":"bank","country":"ID","domains":["allobank.com"],"aliases":["allo bank","allobank"],"riskWeight":35,"needsReview":false}
 ]
 

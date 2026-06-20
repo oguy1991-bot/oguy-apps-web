@@ -18,6 +18,17 @@
   {"tld":".quest","score":6,"reason":"Domain perlu dicek ulang jika digunakan untuk halaman login yang tidak dikenal.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
   {"tld":".support","score":6,"reason":"Nama TLD dapat digunakan untuk menyerupai halaman bantuan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
   {"tld":".help","score":6,"reason":"Nama TLD dapat digunakan untuk menyerupai halaman bantuan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
-  {"tld":".services","score":5,"reason":"Domain perlu dicek ulang jika mengatasnamakan layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."}
+  {"tld":".services","score":5,"reason":"Domain perlu dicek ulang jika mengatasnamakan layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".xyz","score":7,"reason":"Domain murah ini sering dipakai untuk halaman tiruan dan perlu dicek ulang.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".info","score":5,"reason":"Domain perlu dicek ulang jika menyerupai situs layanan resmi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".cfd","score":7,"reason":"Domain ini sering dipakai untuk promo dan halaman login palsu.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".sbs","score":7,"reason":"Domain murah ini sering dipakai untuk kampanye penipuan dan perlu dicek ulang.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".lat","score":6,"reason":"Domain perlu dicek ulang jika disertai ajakan login atau hadiah.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".monster","score":6,"reason":"Domain yang tidak dikenal perlu dicek sebelum dibuka.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".autos","score":6,"reason":"Domain perlu dicek ulang jika menawarkan promo yang terlalu menarik.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".bond","score":6,"reason":"Domain yang tidak dikenal perlu dicek melalui kanal resmi sebelum digunakan.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".cyou","score":7,"reason":"Domain murah ini sering dipakai untuk halaman phishing dan perlu dicek ulang.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".vip","score":6,"reason":"Nama TLD dapat dipakai untuk menyerupai program eksklusif atau investasi.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."},
+  {"tld":".work","score":5,"reason":"Domain perlu dicek ulang jika digunakan untuk tawaran kerja atau login.","note":"TLD ini tidak selalu berbahaya. Gunakan sebagai sinyal tambahan saja."}
 ]
 
